@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --font-orbitron: var(--font-orbitron);
+  --font-rajdhani: var(--font-rajdhani);
+
+  --color-pagani-black: #1a1a1a;
+  --color-pagani-gold: #D4AF37;
+  --color-bright-gold: #FFD700;
+  --color-carbon-gray: #2a2a2a;
+}
+
+/* Global Styles */
+body {
+  @apply bg-pagani-black text-white overflow-x-hidden;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-pagani-black;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-pagani-gold rounded-full;
+}
+
+/* Text Selection */
+::selection {
+  @apply bg-bright-gold text-pagani-black;
+}
